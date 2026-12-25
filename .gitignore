@@ -1,0 +1,23 @@
+# HOOD's own extracted files: not ours to publish (take them from your unpacked copy of the game)
+/workspace/retarget/game/
+/workspace/retarget/Base_Rifle.glb
+/workspace/retarget/Rifle_*.glb
+# Raw downloaded model packs (links in gun_attachments/CREDITS.txt)
+/workspace/retarget/src_*.glb
+/workspace/retarget/smg_src.glb
+# Copies and generated files
+/workspace/smgtest33/
+/workspace/smgtest/mods/
+/workspace/workshop_*.txt
+.godot/
+*.import
+*.uid
+__pycache__/
+*.pyc
+node_modules/
+*.log
+*.zip
+# Secrets
+.env*
+*.pem
+*.key

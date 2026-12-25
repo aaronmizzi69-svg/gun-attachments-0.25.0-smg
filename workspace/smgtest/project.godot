@@ -1,0 +1,13 @@
+config_version=5
+[application]
+config/name="smg_test"
+run/main_scene="res://run.tscn"
+[autoload]
+ItemDB="*res://stubs/item_db.gd"
+GameState="*res://stubs/game_state.gd"
+UIManager="*res://stubs/ui_manager.gd"
+Sfx="*res://stubs/sfx.gd"
+Net="*res://stubs/net.gd"
+SaveGame="*res://stubs/save_game.gd"
+[rendering]
+renderer/rendering_method="gl_compatibility"

@@ -1,0 +1,7 @@
+extends "res://mods/gun_attachments/main.gd"
+## The mod's own main.gd without its start and its frame: the test calls what it needs.
+var row := {}
+func _ready() -> void: pass
+func _process(_d: float) -> void: pass
+func _row_for(_p: Node, _g: StringName) -> Dictionary: return row.duplicate()
+func _exit_tree() -> void: pass

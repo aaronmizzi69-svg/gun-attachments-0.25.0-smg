@@ -1,0 +1,14 @@
+extends "res://mods/gun_attachments/ga_test.gd"
+## What menu.gd uses for the mod: its own main.gd with a bag and a host of its own.
+var who: Node; var made := []; var locked := {}; var crafting := []; var asked := ""
+func _local_player() -> Node: return who
+func request_fit(_g: StringName, slot: String, att: String) -> void:
+	if att == "": row.erase(slot)
+	else: row[slot] = att
+func fitted_on(_p: Node, _g: StringName) -> Dictionary: return row.duplicate()
+func is_unlocked(att: String) -> bool: return not locked.has(att)
+func craft_rows() -> Array: return made
+func craft_serial() -> int: return 1
+func craft_progress() -> Array: return crafting
+func craft_lock(r: Dictionary) -> Dictionary: return {"locked": r.id == "z", "price": 12500}
+func request_craft(id: String) -> void: asked = id

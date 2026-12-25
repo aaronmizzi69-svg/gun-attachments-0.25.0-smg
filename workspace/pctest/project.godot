@@ -1,0 +1,9 @@
+config_version=5
+[application]
+run/main_scene="res://test/run.tscn"
+config/name="pc_tests"
+[autoload]
+ItemDB="*res://stubs/item_db.gd"
+GameState="*res://stubs/game_state.gd"
+UIManager="*res://stubs/ui_manager.gd"
+WorldRuntime="*res://stubs/world_runtime.gd"

@@ -1,0 +1,138 @@
+[h1]0.40.0 - Ten guns, 54 skins and a shooting range[/h1]
+[b]Everyone in the game needs this version.[/b]
+
+[h2]Ten new guns[/h2]
+[list]
+[*][b]AK-47[/b] ($31,000 to unlock, HOOD) - full auto, hits harder than the AR-15 and kicks harder.
+[*][b]Magnum[/b] ($12,500, MILITARY) - 6 rounds, one body hit drops a cop. Slow, with a big kick.
+[*][b]Navy Revolver[/b] ($6,500 to unlock, HOOD) - 6 rounds, two body hits drop a cop.
+[*][b]Crossbow[/b] ($12,000, HOOD) - silent. One bolt, then you reload. Uses its own bolts.
+[*][b]Hunting Rifle[/b] ($27,000, HOOD) - 5 rounds, bolt action, takes any scope.
+[*][b]Typewriter[/b] ($15,000, MILITARY) - 40 rounds, fast.
+[*][b]Heavy MG[/b] ($70,000, MILITARY) - 75-round belts that hit hard. Slow to carry, aim and reload.
+[*][b]Battle Rifle[/b] ($28,000, MILITARY) - 20 heavy rounds, one shot at a time.
+[*][b]Duty Pistol[/b] ($7,000, MILITARY) - 15 rounds, quick and easy to control.
+[*][b]Pump Shotgun[/b] ($14,000, HOOD) - 7 shells and a proper pump.
+[/list]
+
+[h2]54 skins, for guns and attachments[/h2]
+[list]
+[*]32 for your gun: from camo to Black Frost, Dragon Scale, Neon Nights and Solid Gold, in the gunsmith's new SKINS tab.
+[*]22 for your attachments, picked separately. They go on the gun's own sights, magazine, grip and stock too. Each one goes with a gun skin: wear both and you get a named set, with light running along the whole gun.
+[*]Glowing skins move: magma breathes, lightning flickers, metal catches the light.
+[*]Eight are free. Earn the rest with kills or with medals on the range.
+[*]Other players see your skins, and you keep them in every save.
+[/list]
+
+[h2]Shooting range[/h2]
+[list]
+[*]Step into a first-person range from the gunsmith with the gun you're holding, its parts and its skin.
+[*]Pop-ups, Bullseye and Movers have bronze, silver and gold medals. Free Shooting has no clock.
+[*]It never uses your real ammo.
+[/list]
+
+[h2]Saved builds[/h2]
+[list]
+[*]Save the parts and skins on a gun and put them back with one click. Builds carry over to every save.
+[/list]
+
+[h2]Eight new attachments[/h2]
+[list]
+[*]Flashlight, Light and Laser, Bipod, Stubby Grip, Home-made Grip, Micro Dot, Prism Sight and Marksman Scope.
+[/list]
+
+[h2]Inspect your gun[/h2]
+[list]
+[*]Press [b]N[/b] for a close look. Every gun has its own animation, and the key shows in the list next to L and V.
+[/list]
+
+[h2]Learn the gunsmith[/h2]
+[list]
+[*]With your first gun in hand, a short tour shows how attachments work. Skip it, or play it again with HOW IT WORKS.
+[/list]
+
+[h2]Upgrades in the gunsmith[/h2]
+[list]
+[*]The whole upgrade path, every gun and attachment, now has its own tab, even when another mod changes the planner.
+[/list]
+
+[h2]New reload animations[/h2]
+[list]
+[*]The new guns and the game's Rifle have their own first-person reloads. Most have two or three, and you get a random one, never the same twice in a row.
+[*]The LMG, AR-15, SMG, DKS-501 and Rifle also have two ways of being drawn.
+[*]Reload an empty gun and you also work the bolt or slide. With rounds left, that part is skipped.
+[*]LMG: the cover opens and the box and belt are changed.
+[*]Sawn-Off: the barrels break open, the empty shells fall out to the right and two new ones go in.
+[*]DKS-501: the bolt is worked by hand after a shot from the hip.
+[*]SMG, Desert Eagle, Machine Pistol and Home-made Pistol: the slide or bolt moves.
+[/list]
+
+[h2]New sights and aiming[/h2]
+[list]
+[*]All six optics are new models, with clear glass and sharp, glowing dots.
+[*]Scopes have a proper lens edge and finer crosshairs with range marks.
+[*]New iron sights on the LMG, SMG, Machine Pistol and Home-made Pistol, lit dots on the Desert Eagle and a brass bead on the Sawn-Off.
+[*]The AR-15's own sight now has a red ring and dot.
+[/list]
+
+[h2]Lasers[/h2]
+[list]
+[*]Lasers look real: a faint glow at the lens, then nothing until a sharp dot on what it hits.
+[*]The dot moves with your gun when you shoot, reload, draw or run. Your shots still go to the crosshair.
+[*]The Home-made Laser now properly flickers on and off.
+[*]The Rangefinder shows the distance on its own screen too.
+[/list]
+
+[h2]New gunsmith and crafting menus[/h2]
+[list]
+[*]Gunsmith: a bigger, better lit gun you can turn and zoom, with a marker on it for every slot.
+[*]Parts are now picture tiles that show what you own, what's locked and what the rest cost.
+[*]Every attachment shows what it does to your gun before you fit it, with real numbers.
+[*]Crafting: a picture and count for each ingredient, and what you can make right now stands out.
+[*]With Reshape UI or another mod's inventory screen, there is now a Crafting button, and the page opens on top.
+[/list]
+
+[h2]New look for every gun and attachment[/h2]
+[list]
+[*]All the mod's models are repainted in the game's own style: painted light and shadow, worn edges, grime and grain.
+[*]The eight new guns have much more detailed textures and rounder barrels, and the LMG's belt has brass rounds.
+[*]Attachments no longer look like flat dark shapes.
+[*]The Sawn-Off is now gunmetal and walnut, like the game's shotgun.
+[*]The Desert Eagle has a new model with clean edges and lettering.
+[*]Sizes and stats haven't changed.
+[/list]
+
+[h2]Custom magazines[/h2]
+[list]
+[*]The magazine you fitted is now the one your hand takes out and puts in.
+[*]Shotgun and Sawn-Off: with a Shell Holder, the shells come off the holder.
+[*]Shotgun: the Drum Mag is swapped by hand.
+[*]Jungle Mag: the quick flip happens in your hand.
+[/list]
+
+[h2]Other players[/h2]
+[list]
+[*]Magazines, covers, bolts, barrels and shells now move on the new guns when other players reload.
+[*]The slide or bolt moves when they shoot the Desert Eagle, Machine Pistol, Home-made Pistol or DKS-501.
+[/list]
+
+[h2]Balance[/h2]
+[list]
+[*]The LMG reloads much faster: 2.5 times as long as the Rifle, down from 12 times.
+[*]The SMG and LMG take slightly longer to draw.
+[/list]
+
+[h2]Fixes[/h2]
+[list]
+[*]Aiming: the sight now goes straight to the middle of the screen. Before, the gun came up too high and then dropped.
+[*]AR-15 and Shotgun: a new stock now replaces the old one instead of sitting over it.
+[*]Stocks and braces on pistols, optics on the Rifle and muzzle attachments on the Pistol and Shotgun no longer float.
+[*]The LMG's cover no longer hides half of the Reflex. Its optics no longer leave a gap in the barrel, and the AR-15's own foregrip comes off when you fit another.
+[*]The Shotgun's Extended Mag sits under the barrel, and the Hand Stop shows on every pistol.
+[*]The Jungle Mag no longer covers pistol grips, and the SMG has slim magazines that fit it.
+[*]Lasers sit flush on every gun.
+[*]Switching guns partway through a reload no longer leaves a magazine floating beside the gun or empty slots on a shell holder.
+[*]The game's pump no longer shows on the Sawn-Off.
+[*]The Shotgun's drum no longer pokes through the top of the gun.
+[*]The Desert Eagle's own magazine no longer shows inside a custom one.
+[/list]

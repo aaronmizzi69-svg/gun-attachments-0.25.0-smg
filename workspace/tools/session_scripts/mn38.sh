@@ -1,0 +1,1 @@
+cd /home/user/hood/smgtest; GUN=$1 timeout 110 xvfb-run -a -s '-screen 0 1280x720x24' godot --path . --rendering-driver opengl3 --audio-driver Dummy --resolution 1280x720 res://menu.tscn > /tmp/claude-0/s/486856244045/scratchpad/t38/mn_$1.log 2>&1

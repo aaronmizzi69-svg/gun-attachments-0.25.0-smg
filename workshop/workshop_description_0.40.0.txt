@@ -1,0 +1,97 @@
+[h1]LiterallyAaron's Gun Overhaul[/h1]
+Eighteen new guns, 45 attachments, 54 skins, a shooting range, a proper gunsmith and new animations for all of it. One mod.
+
+[h2]Eighteen new guns[/h2]
+[list]
+[*][b]AR-15[/b] - with a holo sight you can switch between zooms
+[*][b]AK-47[/b] - hits harder than the AR-15, and kicks harder too
+[*][b]DKS-501[/b] - bolt-action sniper rifle that fires its own .338 rounds
+[*][b]LMG[/b] - 100-round belt, heavy and slow to handle
+[*][b]SMG[/b] - fast, light on recoil
+[*][b]Battle Rifle[/b] - 20 heavy rounds, one shot at a time
+[*][b]Pump Shotgun[/b] - 7 shells and a proper pump
+[*][b]Hunting Rifle[/b] - 5 heavy rounds and a bolt. Put a scope on it
+[*][b]Crossbow[/b] - silent, one bolt at a time, and one bolt is usually enough
+[*][b]Heavy MG[/b] - 75-round belts that hit hard. You won't be running with it
+[*][b]Typewriter[/b] - 40 rounds, two wooden grips, all noise
+[*][b]Machine Pistol[/b] - very fast, kicks a lot
+[*][b]Desert Eagle[/b] - 7 rounds, two body hits drop a cop
+[*][b]Magnum[/b] - 6 rounds, one body hit drops a cop
+[*][b]Navy Revolver[/b] - 6 rounds, and the cylinder turns with every shot
+[*][b]Duty Pistol[/b] - 15 rounds, easy to control
+[*][b]Sawn-Off[/b] - two barrels, best up close
+[*][b]Home-made Pistol[/b] - you craft it yourself, and it sometimes jams
+[/list]
+
+[h2]45 attachments[/h2]
+Muzzles, grips, magazines, lasers, flashlights, bipods, stocks and optics, for the new guns and for the game's Pistol, Shotgun and Rifle. They change how a gun handles, not just how it looks.
+[list]
+[*]Hold a gun and press [b]U[/b] to open the gunsmith. A short tour shows you around the first time.
+[*]See what every part does to your gun, in real numbers, before you fit it.
+[*]Save your favourite setups and put them back with one click.
+[*]Attachments stay on that one gun, even if you drop it, store it or hand it over.
+[*]Not every part fits every gun. The gunsmith shows you what does.
+[/list]
+
+[h2]54 skins, for guns and attachments[/h2]
+[list]
+[*]Black Frost, Dragon Scale, Neon Nights, Tiger, Magma, Deep Space, Solid Gold and more, on every gun, the game's own included.
+[*]22 more just for attachments. They go on the gun's own sights, magazine, grip and stock too. Match one to your gun skin and you get a named set, with light running along the whole gun.
+[*]Glowing skins move: magma breathes, lightning flickers, metal catches the light.
+[*]Eight are free. Earn the rest with kills or with medals on the range.
+[*]Other players see them. Skins, saved builds, kills and medals stay yours in every save.
+[/list]
+
+[h2]Shooting range[/h2]
+[list]
+[*]Step into a first-person range straight from the gunsmith, with your own gun, parts and skin.
+[*]Pop-ups, Bullseye and Movers, with bronze, silver and gold medals, or just shoot freely.
+[*]It doesn't cost you a single round.
+[/list]
+
+[h2]Animations[/h2]
+[list]
+[*]New first-person reloads for the new guns and the game's Rifle. Most have two or more, so you don't get the same one every time.
+[*]An empty gun reloads differently from one with rounds left.
+[*]Press [b]N[/b] to inspect your gun. Every gun has its own animation.
+[*]Parts really move: the LMG's cover opens, the Sawn-Off breaks open and drops its shells, the Magnum's cylinder swings out, the crossbow's string is drawn back, the DKS-501's and Hunting Rifle's bolts are worked by hand after a shot from the hip, and slides and bolts are pulled.
+[*]Fit a custom magazine and that's the one your hand swaps. With a Shell Holder, the new shells come off the holder.
+[*]Magazines, covers, bolts and shells also move on the new guns when other players reload.
+[/list]
+
+[h2]Shooting[/h2]
+[list]
+[*]Recoil pushes your aim up, and spread builds as you keep firing. Crouching and aiming help.
+[*]Headshots do more damage (not with shotguns).
+[*]Bullets fly five times as fast.
+[/list]
+
+[h2]How to get everything[/h2]
+[list]
+[*]Unlock guns in UPGRADES (in the planner or the gunsmith) on one of two paths, [b]HOOD[/b] or [b]MILITARY[/b]. Picking one locks the other until you buy "Reset gun paths".
+[*]Buy unlocked guns, ammo and attachments at the black market.
+[*]Make the home-made parts and the Home-made Pistol in the Crafting tab of your inventory.
+[*]The First Job now has you craft a Home-made Pistol. Tino gives you what you need.
+[/list]
+
+[h2]Keys[/h2]
+[table]
+[tr][th]Key[/th][th]What it does[/th][/tr]
+[tr][td]U[/td][td]Open the gunsmith[/td][/tr]
+[tr][td]L[/td][td]Laser or flashlight on / off[/td][/tr]
+[tr][td]V[/td][td]Change zoom on sights that have two[/td][/tr]
+[tr][td]N[/td][td]Inspect your gun[/td][/tr]
+[/table]
+
+[h2]Before you install[/h2]
+[list]
+[*][b]Multiplayer:[/b] everyone in the game needs the mod, on the same version.
+[*][b]Remove the old separate mods[/b] if you have them: AR-15, DKS-501 and Headshot Damage. They're all part of this one now.
+[*][b]Reshape Arms:[/b] works alongside it. Its guns keep their own parts and their own menu (T).
+[/list]
+
+[h2]Found a bug?[/h2]
+Leave a comment with the gun, what was fitted on it, and whether you were hosting or had joined. Your godot.log helps a lot.
+
+[h2]Credits[/h2]
+Models and animations from Sketchfab, adapted for this mod: DJMaesen, IVA, TrevorLaws, TORI106, Tuuttipingu, attix84work, Evan Petrov, Steven Jurriaans, notcplkerry, GameDev Nick, FFeller, cesa210, Johannes Bazaryan, Dudu, Aronvctr, Jeyhun1985, BasicModel, andwary, coffee owl, Yevhen Avramenko, D_U, TheParaziT, BarcodeGames, JUST and Cransh. Links and licences are in CREDITS.txt in the mod's folder.

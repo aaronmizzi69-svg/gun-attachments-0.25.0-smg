@@ -1,0 +1,44 @@
+[
+ {
+  "desc": "Gun Attachments 0.22: Tino also hands over what a Home-made Pistol takes, and 18 pistol rounds",
+  "script": "res://scripts/quests/quest_dialogue.gd",
+  "optional": true,
+  "find": "\"grant\": [{\"id\": &\"lockpick\", \"count\": 3}],",
+  "replace": "\"grant\": [{\"id\": &\"lockpick\", \"count\": 3}, {\"id\": &\"metal_scrap\", \"count\": 4}, {\"id\": &\"screw_bag\", \"count\": 2},\n\t\t\t{\"id\": &\"gear\", \"count\": 1}, {\"id\": &\"pistol_ammo\", \"count\": 18}],"
+ },
+ {
+  "desc": "Gun Attachments 0.22: Tino's toast names the scrap",
+  "script": "res://scripts/quests/quest_dialogue.gd",
+  "optional": true,
+  "find": "\"Tino hands you $500 and 3 lockpicks for the gear.\"",
+  "replace": "\"Tino hands you $500, 3 lockpicks, scrap for a home-made pistol and 18 rounds.\""
+ },
+ {
+  "desc": "Gun Attachments 0.22: Tino sends you to craft a pistol, not to the black market",
+  "script": "res://scripts/quests/quest_dialogue.gd",
+  "optional": true,
+  "find": "\"Go visit our contact at the black market building and get yourself some shit.\"",
+  "replace": "\"Nobody sells a fresh face a real piece, so you build your own.\""
+ },
+ {
+  "desc": "Gun Attachments 0.22: Tino's hand-over line",
+  "script": "res://scripts/quests/quest_dialogue.gd",
+  "optional": true,
+  "find": "\"Here's five hundred and some picks.\"\n\t\t\t\t+ \"Tell them Tino sent you, they will get you settled.\"",
+  "replace": "\"Here's five hundred, some picks, scrap, screws, a gear and a few rounds. \"\n\t\t\t\t+ \"Open your bag and put a pistol together in the Crafting tab.\""
+ },
+ {
+  "desc": "Gun Attachments 0.24: a gun's attachments (\"ga_fit\") are kept on the gun item itself, like a water can's level: saved with the game, carried when dropped, stored or handed over",
+  "script": "res://scripts/gameplay/inventory.gd",
+  "optional": true,
+  "find": "const INSTANCE_KEYS: Array[String] = [WaterCan.KEY, \"uses\"]",
+  "replace": "const INSTANCE_KEYS: Array[String] = [WaterCan.KEY, \"uses\", \"ga_fit\"]"
+ },
+ {
+  "desc": "Gun Attachments 0.24: selling a gun to a dealer that buys: its attachments come off into the seller's bag first",
+  "script": "res://scripts/npc/npc.gd",
+  "optional": true,
+  "func": "_server_sell",
+  "prepend": "if archetype == SCRAPPER and not is_dead() and Engine.has_meta(&\"gun_attachments_mod\"):\n\tvar _ga_mod: Object = Engine.get_meta(&\"gun_attachments_mod\")\n\tif is_instance_valid(_ga_mod) and _ga_mod.has_method(&\"before_sell\"):\n\t\t_ga_mod.call(&\"before_sell\", self, peer, slot_index)"
+ }
+]

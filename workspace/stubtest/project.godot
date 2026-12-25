@@ -1,0 +1,11 @@
+config_version=5
+[application]
+config/name="reshape_link_tests"
+run/main_scene="res://test/run.tscn"
+[autoload]
+ItemDB="*res://stubs/item_db.gd"
+Heists="*res://stubs/heists.gd"
+UIManager="*res://stubs/ui_manager.gd"
+GameState="*res://stubs/game_state.gd"
+Unlocks="*res://stubs/unlocks.gd"
+Sfx="*res://stubs/sfx.gd"
